@@ -41,6 +41,8 @@ Group members in **bold**.
 
 ## 2026
 
+- WAMWiki team: **Bonnet T**, Martin J, Wolak M, Martin JS, Dong S, de Villemereuil P, Wiersma E, Fisher DN, Pick J (2026) The Wild Animal Model Wiki [https://wamwiki.github.io/](https://wamwiki.github.io/) https://doi.org/10.5281/zenodo.24562607
+
 - Jenouvrier S, Garnier J, Holland M, van de Walle J,  Patrick SC, **Bonnet T**, Delord K, Ventura F, Barbraud C, Weimerskirch H (2026). Climate mitigation contributes more to population persistence than evolutionary adaptation in a long-lived seabird. _**Proceedings of the National Accademy of Sciences**_ 123 (39) [https://doi.org/10.1073/pnas.2620362123](https://doi.org/10.1073/pnas.2620362123) <br/>
 [![bibtex](/images/bibtex_3.png)](bibs/jenouvrier2026.bib){:target="_blank"} - 
 [![pdf](/images/pdf.png)](pdfs/JenouvrierPNAS2026.pdf){:target="_blank"}
